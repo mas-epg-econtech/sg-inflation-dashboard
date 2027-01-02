@@ -1,28 +1,30 @@
 {
   "ok": false,
-  "date": "2027-01-01",
-  "generated_at_utc": "2027-01-01T00:12:36+00:00",
+  "date": "2027-01-02",
+  "generated_at_utc": "2027-01-02T00:10:17+00:00",
   "problems": [
-    "fairprice.com.sg: no products scraped for 2027-01-01"
+    "fairprice.com.sg: no products scraped for 2027-01-02",
+    "shengsiong.com.sg: no products scraped for 2027-01-02",
+    "Sheng Siong proxy not working (check DataImpulse balance: journalctl -u gost-proxy | tail)"
   ],
   "counts": {
     "fairprice.com.sg": {
       "today": 0,
-      "recent_median": 63978.0,
+      "recent_median": 64017,
       "last_date": "2026-12-27"
     },
     "coldstorage.com.sg": {
       "today": 10718,
       "recent_median": 10570.5,
-      "last_date": "2027-01-01"
+      "last_date": "2027-01-02"
     },
     "shengsiong.com.sg": {
-      "today": 8007,
-      "recent_median": 7989,
+      "today": 0,
+      "recent_median": 7990.0,
       "last_date": "2027-01-01"
     }
   },
-  "disk_free_gb": 14.9,
+  "disk_free_gb": 14.6,
   "dashboard_age_hours": 0.0,
-  "proxy_ok": true
+  "proxy_ok": false
 }
